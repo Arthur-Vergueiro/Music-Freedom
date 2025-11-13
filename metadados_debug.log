@@ -1,0 +1,524 @@
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:26
+BUSCA: YouTube Search: Capital Inicial Fogo
+============================================================
+
+--- RESULTADO 1 ---
+  posicao: 1
+  titulo: CAPITAL INICIAL | FOGO - ACÚSTICO MTV
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=YVqcbslCf0o
+  duracao: 273
+  visualizacoes: 9730923
+
+--- RESULTADO 2 ---
+  posicao: 2
+  titulo: Capital Inicial - Fogo (Pseudo Video) (Ao Vivo)
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=86_zr1mGzZs
+  duracao: 299
+  visualizacoes: 1397542
+
+--- RESULTADO 3 ---
+  posicao: 3
+  titulo: Letra Capital Inicial-Fogo
+  canal: erisson light
+  url: https://www.youtube.com/watch?v=4MabV7BmNiE
+  duracao: 260
+  visualizacoes: 2293435
+
+--- RESULTADO 4 ---
+  posicao: 4
+  titulo: Fogo (Ao Vivo em São Paulo) - Turnê Capital Inicial 4.0
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=yMlcuPwKCDQ
+  duracao: 338
+  visualizacoes: 293484
+
+--- RESULTADO 5 ---
+  posicao: 5
+  titulo: Fogo
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=0vExJo0cmEo
+  duracao: 278
+  visualizacoes: 181765
+
+--- RESULTADO 6 ---
+  posicao: 6
+  titulo: Capital Inicial - As Melhores
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=xgFGIP5QeMc
+  duracao: 6994
+  visualizacoes: 2224669
+
+--- RESULTADO 7 ---
+  posicao: 7
+  titulo: Capital Inicial - Fogo (Ao Vivo) (Video)
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=AHBdxWfXpvg
+  duracao: 294
+  visualizacoes: 5556424
+
+--- RESULTADO 8 ---
+  posicao: 8
+  titulo: Fogo
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=xbDevCTNWiM
+  duracao: 280
+  visualizacoes: 562316
+
+--- RESULTADO 9 ---
+  posicao: 9
+  titulo: CAPITAL INICIAL FEAT ANA GABRIELA | FOGO | VÍDEO OFICIAL 4.0
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=5D56-ugNHE0
+  duracao: 312
+  visualizacoes: 546242
+
+--- RESULTADO 10 ---
+  posicao: 10
+  titulo: Capital Inicial Fogo (Legendado) Trilha Sonora Sangue Bom HD
+  canal: Luana Camara
+  url: https://www.youtube.com/watch?v=GddIfsd9jjY
+  duracao: 269
+  visualizacoes: 357108
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:26
+BUSCA: Resultados Classificados: Capital Inicial Fogo
+============================================================
+
+--- RESULTADO 1 ---
+  titulo: CAPITAL INICIAL | FOGO - ACÚSTICO MTV
+  pontuacao: 22
+  url: https://www.youtube.com/watch?v=YVqcbslCf0o
+
+--- RESULTADO 2 ---
+  titulo: Capital Inicial - Fogo (Pseudo Video) (Ao Vivo)
+  pontuacao: 7
+  url: https://www.youtube.com/watch?v=86_zr1mGzZs
+
+--- RESULTADO 3 ---
+  titulo: Letra Capital Inicial-Fogo
+  pontuacao: 17
+  url: https://www.youtube.com/watch?v=4MabV7BmNiE
+
+--- RESULTADO 4 ---
+  titulo: Fogo (Ao Vivo em São Paulo) - Turnê Capital Inicial 4.0
+  pontuacao: 7
+  url: https://www.youtube.com/watch?v=yMlcuPwKCDQ
+
+--- RESULTADO 5 ---
+  titulo: Fogo
+  pontuacao: 7
+  url: https://www.youtube.com/watch?v=0vExJo0cmEo
+
+--- RESULTADO 6 ---
+  titulo: Capital Inicial - As Melhores
+  pontuacao: 12
+  url: https://www.youtube.com/watch?v=xgFGIP5QeMc
+
+--- RESULTADO 7 ---
+  titulo: Capital Inicial - Fogo (Ao Vivo) (Video)
+  pontuacao: 7
+  url: https://www.youtube.com/watch?v=AHBdxWfXpvg
+
+--- RESULTADO 8 ---
+  titulo: Fogo
+  pontuacao: 7
+  url: https://www.youtube.com/watch?v=xbDevCTNWiM
+
+--- RESULTADO 9 ---
+  titulo: CAPITAL INICIAL FEAT ANA GABRIELA | FOGO | VÍDEO OFICIAL 4.0
+  pontuacao: 15
+  url: https://www.youtube.com/watch?v=5D56-ugNHE0
+
+--- RESULTADO 10 ---
+  titulo: Capital Inicial Fogo (Legendado) Trilha Sonora Sangue Bom HD
+  pontuacao: 15
+  url: https://www.youtube.com/watch?v=GddIfsd9jjY
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:29
+BUSCA: Metadados Brutos YouTube
+============================================================
+titulo_original: CAPITAL INICIAL | FOGO - ACÚSTICO MTV
+artista_youtube: 
+uploader: Capital Inicial
+upload_date: 20200623
+duration: 273
+view_count: 9730923
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:29
+BUSCA: Query Original
+============================================================
+input: Capital Inicial Fogo
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:29
+BUSCA: Parser de Query
+============================================================
+resultado: Apenas título detectado
+titulo: Capital Inicial Fogo
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:29
+BUSCA: Antes da Consulta Externa
+============================================================
+artista_final: Capital Inicial
+titulo_base: Capital Inicial Fogo
+artista_query: None
+titulo_query: Capital Inicial Fogo
+artista_youtube: Capital Inicial
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:29
+BUSCA: MusicBrainz: Capital Inicial - Capital Inicial Fogo
+============================================================
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:29
+BUSCA: APIs Externas
+============================================================
+DADOS: Nenhum resultado encontrado
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:01:29
+BUSCA: Metadados Finais Escolhidos
+============================================================
+artista: Capital Inicial
+titulo: Capital Inicial Fogo
+album: None
+ano: 2020
+track_number: None
+genero: Pop
+nome_arquivo: Capital Inicial [2020] Capital Inicial Fogo
+titulo_original: CAPITAL INICIAL | FOGO - ACÚSTICO MTV
+fonte_metadados: YouTube
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:54:44
+BUSCA: Busca YouTube: Fogo Capital Inicial
+============================================================
+
+--- RESULTADO 1 ---
+  indice: 7
+  titulo: CAPITAL INICIAL FEAT ANA GABRIELA | FOGO | VÍDEO OFICIAL 4.0
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=5D56-ugNHE0
+  duracao: 05:12
+  visualizacoes: 546,242
+  pontuacao: 29
+
+--- RESULTADO 2 ---
+  indice: 9
+  titulo: CAPITAL INICIAL | FOGO  (versão You Pop You Rock)
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=2QN0Pmkw5LA
+  duracao: 04:12
+  visualizacoes: 524,554
+  pontuacao: 29
+
+--- RESULTADO 3 ---
+  indice: 10
+  titulo: Fogo - Capital Inicial
+  canal: davi2540
+  url: https://www.youtube.com/watch?v=5wLZP7s2qng
+  duracao: 04:40
+  visualizacoes: 22,600
+  pontuacao: 20
+
+--- RESULTADO 4 ---
+  indice: 1
+  titulo: CAPITAL INICIAL | FOGO - ACÚSTICO MTV
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=YVqcbslCf0o
+  duracao: 04:33
+  visualizacoes: 9,731,667
+  pontuacao: 19
+
+--- RESULTADO 5 ---
+  indice: 2
+  titulo: Capital Inicial - Fogo (Pseudo Video) (Ao Vivo)
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=86_zr1mGzZs
+  duracao: 04:59
+  visualizacoes: 1,397,589
+  pontuacao: 19
+
+--- RESULTADO 6 ---
+  indice: 3
+  titulo: Fogo (Ao Vivo em São Paulo) - Turnê Capital Inicial 4.0
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=yMlcuPwKCDQ
+  duracao: 05:38
+  visualizacoes: 293,484
+  pontuacao: 19
+
+--- RESULTADO 7 ---
+  indice: 4
+  titulo: Fogo
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=0vExJo0cmEo
+  duracao: 04:38
+  visualizacoes: 181,750
+  pontuacao: 19
+
+--- RESULTADO 8 ---
+  indice: 5
+  titulo: Capital Inicial - Fogo (Ao Vivo) (Video)
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=AHBdxWfXpvg
+  duracao: 04:54
+  visualizacoes: 5,556,435
+  pontuacao: 19
+
+--- RESULTADO 9 ---
+  indice: 8
+  titulo: Fogo
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=xbDevCTNWiM
+  duracao: 04:40
+  visualizacoes: 562,330
+  pontuacao: 19
+
+--- RESULTADO 10 ---
+  indice: 6
+  titulo: Letra Capital Inicial-Fogo
+  canal: erisson light
+  url: https://www.youtube.com/watch?v=4MabV7BmNiE
+  duracao: 04:20
+  visualizacoes: 2,293,461
+  pontuacao: 13
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 18:55:49
+BUSCA: Busca YouTube: https://www.youtube.com/watch?v=AHBdxWfXpvg
+============================================================
+
+--- RESULTADO 1 ---
+  indice: 5
+  titulo: Sextou - Fogo
+  canal: Pai do Digo Lopes
+  url: https://www.youtube.com/watch?v=6vevdeW8tA4
+  duracao: 04:39
+  visualizacoes: 133
+  pontuacao: 5
+
+--- RESULTADO 2 ---
+  indice: 1
+  titulo: Capital Inicial - Fogo (Ao Vivo) (Video)
+  canal: Capital Inicial
+  url: https://www.youtube.com/watch?v=AHBdxWfXpvg
+  duracao: 04:54
+  visualizacoes: 5,556,435
+  pontuacao: -2
+
+--- RESULTADO 3 ---
+  indice: 2
+  titulo: PLAYLIST DA BAD: 20 MÚSICAS TRISTES QUE EU AMO ❣ By Larissa Mocellin
+  canal: Larissa Mocellin 
+  url: https://www.youtube.com/watch?v=kEcXWNTjjmI
+  duracao: 10:07
+  visualizacoes: 44,611
+  pontuacao: -5
+
+--- RESULTADO 4 ---
+  indice: 3
+  titulo: MixRay #9   TOP 10 Favoritas do Capital Inicial
+  canal: MixRay
+  url: https://www.youtube.com/watch?v=9qCCpyzc8C4
+  duracao: 16:29
+  visualizacoes: 80
+  pontuacao: -5
+
+--- RESULTADO 5 ---
+  indice: 4
+  titulo: 😇✡❤ Mensagem do Arcanjo Metatron
+  canal: AlvoreSer da Vida Terapias ®️ com Cássia Primo
+  url: https://www.youtube.com/watch?v=etoSaZhTqpU
+  duracao: 61:14
+  visualizacoes: 6,540
+  pontuacao: -5
+
+--- RESULTADO 6 ---
+  indice: 6
+  titulo: 💜 AMOR DE ALMAS  | Leitura Intuitiva.
+  canal: Liz Tarot Oficial
+  url: https://www.youtube.com/watch?v=aSm9dWP7y3E
+  duracao: 28:36
+  visualizacoes: 1,836
+  pontuacao: -5
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-05 19:02:34
+BUSCA: Busca YouTube: Slowdiving dune
+============================================================
+
+--- RESULTADO 1 ---
+  indice: 2
+  titulo: Slowdiving
+  canal: Duñe
+  url: https://www.youtube.com/watch?v=L3Uvz4D3VPY
+  duracao: 03:14
+  visualizacoes: 161,435
+  pontuacao: 13
+
+--- RESULTADO 2 ---
+  indice: 1
+  titulo: Duñe x Crayon - Slowdiving (ft. Lossapardo)
+  canal: Roche Musique
+  url: https://www.youtube.com/watch?v=e2GDSt8BycU
+  duracao: 03:14
+  visualizacoes: 34,588
+  pontuacao: 10
+
+--- RESULTADO 3 ---
+  indice: 3
+  titulo: Duñe - Slowdiving
+  canal: STREAM MUSIC
+  url: https://www.youtube.com/watch?v=Twe04xXJzVE
+  duracao: 03:20
+  visualizacoes: 2,336
+  pontuacao: 10
+
+--- RESULTADO 4 ---
+  indice: 4
+  titulo: Duñe x Crayon - Slowdiving (feat. Lossapardo)
+  canal: whitemonkey
+  url: https://www.youtube.com/watch?v=BS1oY8isTCY
+  duracao: 02:45
+  visualizacoes: 321
+  pontuacao: 10
+
+--- RESULTADO 5 ---
+  indice: 5
+  titulo: Crayon x Duñe feat. Lossapardo - Slowdiving
+  canal: Preferably At Night
+  url: https://www.youtube.com/watch?v=C6NZnZWXFkE
+  duracao: 03:14
+  visualizacoes: 551
+  pontuacao: 10
+
+--- RESULTADO 6 ---
+  indice: 6
+  titulo: Duñe x Crayon feat. Lossapardo - Slowdiving
+  canal: dreamcatcher
+  url: https://www.youtube.com/watch?v=brqn-SLbOy0
+  duracao: 03:07
+  visualizacoes: 759
+  pontuacao: 10
+
+--- RESULTADO 7 ---
+  indice: 7
+  titulo: Duñe x Crayon - So Bad
+  canal: Roche Musique
+  url: https://www.youtube.com/watch?v=VDDAN5sMRko
+  duracao: 03:09
+  visualizacoes: 112,218
+  pontuacao: 8
+
+--- RESULTADO 8 ---
+  indice: 9
+  titulo: Save Yourself First
+  canal: Duñe
+  url: https://www.youtube.com/watch?v=mU28qiPBKjs
+  duracao: 04:09
+  visualizacoes: 114,562
+  pontuacao: 8
+
+--- RESULTADO 9 ---
+  indice: 8
+  titulo: Duñe x Crayon - Invisible (ft. Aurélie Saada)
+  canal: Roche Musique
+  url: https://www.youtube.com/watch?v=xX15W-ak52U
+  duracao: 04:48
+  visualizacoes: 9,487
+  pontuacao: 5
+
+--- RESULTADO 10 ---
+  indice: 10
+  titulo: Duñe x Crayon - Save Yourself First (ft. Béesau)
+  canal: Roche Musique
+  url: https://www.youtube.com/watch?v=w7psF0J7COw
+  duracao: 04:09
+  visualizacoes: 21,115
+  pontuacao: 5
+============================================================
+
+
+============================================================
+TIMESTAMP: 2025-10-06 19:54:50
+BUSCA: Busca YouTube: Linkin Park - In the end
+============================================================
+
+--- RESULTADO 1 ---
+  indice: 1
+  titulo: In The End [Official HD Music Video] - Linkin Park
+  canal: Linkin Park
+  url: https://www.youtube.com/watch?v=eVTXPUF4Oz4
+  duracao: 03:38
+  visualizacoes: 2,113,122,032
+  pontuacao: 47
+
+--- RESULTADO 2 ---
+  indice: 2
+  titulo: Linkin Park - In the End (Lyrics)
+  canal: Dan Music
+  url: https://www.youtube.com/watch?v=d_toKURCt10
+  duracao: 03:36
+  visualizacoes: 14,811,070
+  pontuacao: 38
+
+--- RESULTADO 3 ---
+  indice: 5
+  titulo: Linkin Park - In The End (Mellen Gi & Tommee Profitt Remix)
+  canal: TrapMusicHDTV
+  url: https://www.youtube.com/watch?v=WNeLUngb-Xg
+  duracao: 03:39
+  visualizacoes: 1,151,703,430
+  pontuacao: 38
+
+--- RESULTADO 4 ---
+  indice: 3
+  titulo: Linkin Park - In the End (Live In Texas)
+  canal: Linkin Park
+  url: https://www.youtube.com/watch?v=pQto8npSUC0
+  duracao: 03:54
+  visualizacoes: 7,850,399
+  pontuacao: 37
+
+--- RESULTADO 5 ---
+  indice: 4
+  titulo: In the End
+  canal: Linkin Park
+  url: https://www.youtube.com/watch?v=gB9P0kpc1O4
+  duracao: 03:36
+  visualizacoes: 32,517,727
+  pontuacao: 32
+============================================================
+

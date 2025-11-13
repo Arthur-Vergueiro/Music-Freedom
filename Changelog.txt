@@ -1,0 +1,41 @@
+MF_v0.0.0
+Teste apenas para ver se as libs funcionavam e tudo em linha de código.
+
+MF_v0.0.1
+Teste de interface com a lib do tkinter.
+
+MF_v0.0.2
+Dar nome ao arquivo se tornou opcional. Acrescentada uma barra de status.
+
+MF_v0.0.3
+Pasta de destino dos arquivos configurável e mensagens de status
+
+MF_v0.0.4
+Melhorias na interface e pasta de arquivos agora salva a pasta que foi salva. Compiler test
+
+MF_v0.0.5
+Fix bug do campo de input que estava sendo movido para baixo, pois havia dois campos, uma para busca por nome e um para url
+
+MF_v0.0.6
+Removido o seletor para URL ou nome, agora a detecção do campo é automática. Acrescentado um botão para abrir a pasta de músicas no windows explorer
+
+MF_v0.1.0
+Detecção da música se tornou mais inteligente, pois estava baixando músicas ao vivo. Inserção de metadados nos arquivos usando APIs confiáveis de infos de músicas
+
+MF_v0.1.1
+Modo Debug para entender o retorno do sistema de classificação
+
+### MF_v0.2.0
+### Modo debug modular, agora dá pra deixar 0/1, criação da busca detalhada, seleção manual de resultados, sistema de pontuação melhorado, alterado o fluxo de trabalho, Classificação exposta para maior clareza
+### Versão quebrada. Durante as alterações quebrou e foi mais fácil dar um rollback
+
+MF_v0.2.1
+Código quebrado em módulos funcionais para funcionar com o POO
+
+MF_v0.2.2
+Playlists, subpastas para playlists
+Bug na interface da busca detalhada, não importa qual seleciona da lista, o ID (column 1) é o que é usado para baixar. Apontar para qual está selecionado.
+
+
+Upgrades futuros
+m3u8, lista indexada, aba de configurações, player, transferência p2p
